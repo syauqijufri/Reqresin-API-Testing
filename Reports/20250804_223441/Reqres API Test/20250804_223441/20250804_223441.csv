@@ -1,0 +1,16 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Reqres API Test,,,,04-08-2025 22:34:42,04-08-2025 22:34:44,2.102s,PASSED
+,,,,,,,
+Test Cases/Reqres List User,,,,04-08-2025 22:34:42,04-08-2025 22:34:44,1.422s,PASSED
+"response = sendRequest(findTestObject(""Reqres List User""))",,,,04-08-2025 22:34:42,04-08-2025 22:34:43,1.219s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,04-08-2025 22:34:43,04-08-2025 22:34:44,0.011s,PASSED
+"verifyElementPropertyValue(response, ""page"", 1)",,,,04-08-2025 22:34:44,04-08-2025 22:34:44,0.028s,PASSED
+"verifyElementPropertyValue(response, ""per_page"", 6)",,,,04-08-2025 22:34:44,04-08-2025 22:34:44,0.011s,PASSED
+"verifyElementPropertyValue(response, ""total"", 12)",,,,04-08-2025 22:34:44,04-08-2025 22:34:44,0.010s,PASSED
+"verifyElementPropertyValue(response, ""total_pages"", 2)",,,,04-08-2025 22:34:44,04-08-2025 22:34:44,0.009s,PASSED
+,,,,,,,
+Test Cases/Reqres Register User,,,,04-08-2025 22:34:44,04-08-2025 22:34:44,0.592s,PASSED
+"response = sendRequest(findTestObject(""Reqres Register User""))",,,,04-08-2025 22:34:44,04-08-2025 22:34:44,0.536s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,04-08-2025 22:34:44,04-08-2025 22:34:44,0.004s,PASSED
+"verifyElementPropertyValue(response, ""id"", 4)",,,,04-08-2025 22:34:44,04-08-2025 22:34:44,0.017s,PASSED
+"verifyElementPropertyValue(response, ""token"", ""QpwL5tke4Pnpja7X4"")",,,,04-08-2025 22:34:44,04-08-2025 22:34:44,0.014s,PASSED

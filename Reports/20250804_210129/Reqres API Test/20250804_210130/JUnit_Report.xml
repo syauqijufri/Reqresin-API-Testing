@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Reqres API Test" time="1.103" tests="1" failures="0" errors="0">
+   <testsuite name="Reqres API Test" tests="1" failures="0" errors="0" time="1.103" skipped="0" timestamp="04-08-2025T21:01:32" hostname="syauqihaljufrie - localhost" id="Test Suites/Reqres API Test">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/syauqihaljufrie/Desktop/Loker/2025 Loker/qoin/Katalon reqresin qoin/Reqressin-API-Testing/Reports/20250804_210129/Reqres API Test/20250804_210130"/>
+         <property name="logFiles" value="/Users/syauqihaljufrie/Desktop/Loker/2025 Loker/qoin/Katalon reqresin qoin/Reqressin-API-Testing/Reports/20250804_210129/Reqres API Test/20250804_210130/execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="syauqihaljufrie - localhost"/>
+         <property name="hostAddress" value="127.0.0.1"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="10.1.1.0"/>
+      </properties>
+      <testcase name="Test Cases/Reqres List User" time="1.001" classname="Test Cases/Reqres List User" status="PASSED">
+         <system-out><![CDATA[04-08-2025T21:01:32 - [TEST_CASE][PASSED] - Test Cases/Reqres List User: Test Cases/Reqres List User
+
+04-08-2025T21:01:32 - [TEST_STEP][PASSED] - response = sendRequest(findTestObject("Reqres List User")): Send request successfully
+
+04-08-2025T21:01:33 - [MESSAGE][INFO] - HAR: /Users/syauqihaljufrie/Desktop/Loker/2025 Loker/qoin/Katalon reqresin qoin/Reqressin-API-Testing/Reports/20250804_210129/Reqres API Test/20250804_210130/requests/main/Reqres-List-User_0.har
+
+04-08-2025T21:01:33 - [MESSAGE][PASSED] - Send request successfully
+
+04-08-2025T21:01:33 - [TEST_STEP][PASSED] - verifyResponseStatusCode(response, 200): Verify response status code successfully
+
+04-08-2025T21:01:33 - [MESSAGE][PASSED] - Verify response status code successfully
+
+04-08-2025T21:01:33 - [TEST_STEP][PASSED] - verifyElementPropertyValue(response, "page", 1): Verify element property value successfully
+
+04-08-2025T21:01:33 - [MESSAGE][PASSED] - Verify element property value successfully
+
+04-08-2025T21:01:33 - [TEST_STEP][PASSED] - verifyElementPropertyValue(response, "per_page", 6): Verify element property value successfully
+
+04-08-2025T21:01:33 - [MESSAGE][PASSED] - Verify element property value successfully
+
+04-08-2025T21:01:33 - [TEST_STEP][PASSED] - verifyElementPropertyValue(response, "total", 12): Verify element property value successfully
+
+04-08-2025T21:01:33 - [MESSAGE][PASSED] - Verify element property value successfully
+
+04-08-2025T21:01:33 - [TEST_STEP][PASSED] - verifyElementPropertyValue(response, "total_pages", 2): Verify element property value successfully
+
+04-08-2025T21:01:33 - [MESSAGE][PASSED] - Verify element property value successfully]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[04-08-2025T21:01:32 - [TEST_SUITE][PASSED] - Reqres API Test: Test Cases/Reqres List User]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

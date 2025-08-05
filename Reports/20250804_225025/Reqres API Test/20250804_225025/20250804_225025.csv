@@ -1,0 +1,32 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Reqres API Test,,,,04-08-2025 22:50:26,04-08-2025 22:50:27,1.621s,PASSED
+,,,,,,,
+Test Cases/Reqres List User,,,,04-08-2025 22:50:26,04-08-2025 22:50:27,0.908s,PASSED
+"response = sendRequest(findTestObject(""Reqres List User""))",,,,04-08-2025 22:50:26,04-08-2025 22:50:27,0.750s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.009s,PASSED
+"verifyElementPropertyValue(response, ""page"", 1)",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.027s,PASSED
+"verifyElementPropertyValue(response, ""per_page"", 6)",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.010s,PASSED
+"verifyElementPropertyValue(response, ""total"", 12)",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.011s,PASSED
+"verifyElementPropertyValue(response, ""total_pages"", 2)",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.009s,PASSED
+,,,,,,,
+Test Cases/Reqres Register User,,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.478s,PASSED
+"response = sendRequest(findTestObject(""Reqres Register User""))",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.422s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.004s,PASSED
+"verifyElementPropertyValue(response, ""id"", 4)",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.017s,PASSED
+"verifyElementPropertyValue(response, ""token"", ""QpwL5tke4Pnpja7X4"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.014s,PASSED
+,,,,,,,
+Test Cases/ReqRes Single User,,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.156s,PASSED
+"response = sendRequest(findTestObject(""Reqres Single User""))",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.068s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.001s,PASSED
+json = JsonSlurper().parseText(response.getResponseText()),,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.004s,PASSED
+"assert data.containsKey(""id"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.005s,PASSED
+"assert data.containsKey(""email"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.001s,PASSED
+"assert data.containsKey(""first_name"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.002s,PASSED
+"assert data.containsKey(""last_name"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.001s,PASSED
+"assert data.containsKey(""avatar"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.001s,PASSED
+"verifyElementPropertyValue(response, ""data.id"", 1)",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.011s,PASSED
+"verifyElementPropertyValue(response, ""data.email"", ""george.bluth@reqres.in"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.008s,PASSED
+"verifyElementPropertyValue(response, ""data.first_name"", ""George"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.009s,PASSED
+"verifyElementPropertyValue(response, ""data.last_name"", ""Bluth"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.008s,PASSED
+"assert support.containsKey(""url"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.000s,PASSED
+"assert text.contains(""Content Caddy"")",,,,04-08-2025 22:50:27,04-08-2025 22:50:27,0.001s,PASSED

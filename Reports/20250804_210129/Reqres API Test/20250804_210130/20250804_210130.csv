@@ -1,0 +1,10 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Reqres API Test,,,,04-08-2025 21:01:32,04-08-2025 21:01:33,1.103s,PASSED
+,,,,,,,
+Test Cases/Reqres List User,,,,04-08-2025 21:01:32,04-08-2025 21:01:33,1.001s,PASSED
+"response = sendRequest(findTestObject(""Reqres List User""))",,,,04-08-2025 21:01:32,04-08-2025 21:01:33,0.798s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,04-08-2025 21:01:33,04-08-2025 21:01:33,0.007s,PASSED
+"verifyElementPropertyValue(response, ""page"", 1)",,,,04-08-2025 21:01:33,04-08-2025 21:01:33,0.028s,PASSED
+"verifyElementPropertyValue(response, ""per_page"", 6)",,,,04-08-2025 21:01:33,04-08-2025 21:01:33,0.011s,PASSED
+"verifyElementPropertyValue(response, ""total"", 12)",,,,04-08-2025 21:01:33,04-08-2025 21:01:33,0.012s,PASSED
+"verifyElementPropertyValue(response, ""total_pages"", 2)",,,,04-08-2025 21:01:33,04-08-2025 21:01:33,0.011s,PASSED

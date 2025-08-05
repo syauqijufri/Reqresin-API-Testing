@@ -1,0 +1,40 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Reqres API Test,,,,04-08-2025 23:19:20,04-08-2025 23:19:23,2.246s,PASSED
+,,,,,,,
+Test Cases/Reqres List User,,,,04-08-2025 23:19:21,04-08-2025 23:19:21,0.955s,PASSED
+"response = sendRequest(findTestObject(""Reqres List User""))",,,,04-08-2025 23:19:21,04-08-2025 23:19:21,0.756s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,04-08-2025 23:19:21,04-08-2025 23:19:21,0.007s,PASSED
+"verifyElementPropertyValue(response, ""page"", 1)",,,,04-08-2025 23:19:21,04-08-2025 23:19:21,0.025s,PASSED
+"verifyElementPropertyValue(response, ""per_page"", 6)",,,,04-08-2025 23:19:21,04-08-2025 23:19:21,0.011s,PASSED
+"verifyElementPropertyValue(response, ""total"", 12)",,,,04-08-2025 23:19:21,04-08-2025 23:19:21,0.012s,PASSED
+"verifyElementPropertyValue(response, ""total_pages"", 2)",,,,04-08-2025 23:19:21,04-08-2025 23:19:21,0.012s,PASSED
+json = JsonSlurper().parseText(response.getResponseText()),,,,04-08-2025 23:19:21,04-08-2025 23:19:21,0.007s,PASSED
+"data.eachWithIndex({ java.lang.Object item, java.lang.Object index -> ... })",,,,04-08-2025 23:19:21,04-08-2025 23:19:21,0.007s,PASSED
+,,,,,,,
+Test Cases/Reqres Register User,,,,04-08-2025 23:19:21,04-08-2025 23:19:22,0.455s,PASSED
+"response = sendRequest(findTestObject(""Reqres Register User""))",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.391s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.004s,PASSED
+"verifyElementPropertyValue(response, ""id"", 4)",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.019s,PASSED
+"verifyElementPropertyValue(response, ""token"", ""QpwL5tke4Pnpja7X4"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.016s,PASSED
+,,,,,,,
+Test Cases/ReqRes Single User,,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.192s,PASSED
+"response = sendRequest(findTestObject(""Reqres Single User""))",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.078s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.001s,PASSED
+json = JsonSlurper().parseText(response.getResponseText()),,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.000s,PASSED
+"assert data.containsKey(""id"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.001s,PASSED
+"assert data.containsKey(""email"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.002s,PASSED
+"assert data.containsKey(""first_name"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.001s,PASSED
+"assert data.containsKey(""last_name"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.001s,PASSED
+"assert data.containsKey(""avatar"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.001s,PASSED
+"verifyElementPropertyValue(response, ""data.id"", 1)",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.010s,PASSED
+"verifyElementPropertyValue(response, ""data.email"", ""george.bluth@reqres.in"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.009s,PASSED
+"verifyElementPropertyValue(response, ""data.first_name"", ""George"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.012s,PASSED
+"verifyElementPropertyValue(response, ""data.last_name"", ""Bluth"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.022s,PASSED
+"assert support.containsKey(""url"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.002s,PASSED
+"assert text.contains(""Content Caddy"")",,,,04-08-2025 23:19:22,04-08-2025 23:19:22,0.002s,PASSED
+,,,,,,,
+Test Cases/Reqres Update User,,,,04-08-2025 23:19:22,04-08-2025 23:19:23,0.558s,PASSED
+"response = sendRequest(findTestObject(""Reqres update User""))",,,,04-08-2025 23:19:22,04-08-2025 23:19:23,0.529s,PASSED
+"verifyResponseStatusCode(response, 200)",,,,04-08-2025 23:19:23,04-08-2025 23:19:23,0.003s,PASSED
+json = JsonSlurper().parseText(response.getResponseText()),,,,04-08-2025 23:19:23,04-08-2025 23:19:23,0.002s,PASSED
+"assert json.containsKey(""updatedAt"")",,,,04-08-2025 23:19:23,04-08-2025 23:19:23,0.001s,PASSED
